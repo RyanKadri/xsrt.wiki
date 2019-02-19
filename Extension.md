@@ -9,9 +9,8 @@ At the moment, this extension is not published on the Chrome store. Instead, you
 it as an unpacked extension. You can either build the extension yourself (See [Setup](Setup.md))
 or install it pre-built from NPM. 
 
-If you want to use the prebuilt version of the extension, you are in luck! It will have been
-downloaded from NPM when you ran `npm run initialize`. You can find the unpacked extension in
-`node_modules/@xsrt/extension/dist` (relative to this project's root).
+If you want to use the prebuilt version of the extension, you can run `npm install -D @xsrt/extension`.
+You can find the unpacked extension in `node_modules/@xsrt/extension/dist` (relative to this project's root).
 You can follow your browser's instructions to install this unpacked extension.
 
 ## Usage
